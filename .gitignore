@@ -1,0 +1,20 @@
+# Ignore build artifacts
+*.o
+*.obj
+*.exe
+*.out
+
+# Visual Studio files
+*.vcxproj*
+*.sdf
+*.opensdf
+*.vcproj*
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
